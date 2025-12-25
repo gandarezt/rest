@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Restaurante Mobile App",
+  "description": "A sleek, modern restaurant application with menu browsing, cart management, and WhatsApp ordering integration based on the provided design screenshots.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
